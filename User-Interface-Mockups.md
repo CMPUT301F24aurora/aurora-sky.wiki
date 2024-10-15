@@ -55,15 +55,15 @@
 
 | **Organizer Edit Page** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Event_Edit.png?raw=true" alt="Entrants List" width="200"/> |- US 02.04.02 As an organizer, I want to update an event poster to provide visual information to entrants <br>|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Event_Edit.png?raw=true" alt="Entrants List" width="200"/><br> Organizers can update event posters |- US 02.04.02 As an organizer, I want to update an event poster to provide visual information to entrants <br>|
 
 
 ## Admin
 
 | **Admin View and Edit Page features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_View.png?raw=true" alt="Admin View Page" width="200"/> | - US 03.04.01 As an administrator, I want to be able to browse events.<br> - US 03.05.01 As an administrator, I want to be able to browse profiles.<br> |
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_view_for_events.png?raw=true" alt="Admin Event View Page" width="200"/> | - US 03.01.01 As an administrator, I want to be able to remove events.<br> - US 03.06.01 As an administrator, I want to be able to browse images.<br>|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_View.png?raw=true" alt="Admin View Page" width="200"/><br> Administrators can browse events and profiles | - US 03.04.01 As an administrator, I want to be able to browse events.<br> - US 03.05.01 As an administrator, I want to be able to browse profiles.<br> |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_view_for_events.png?raw=true" alt="Admin Event View Page" width="200"/> <br> Administrators can remove events and browse images | - US 03.01.01 As an administrator, I want to be able to remove events.<br> - US 03.06.01 As an administrator, I want to be able to browse images.<br>|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_view_for_event_detail.png?raw=true" alt="Admin Profile List Page" width="200"/> |- US 03.03.02 As an administrator, I want to be able to remove hashed QR code data.<br>|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_Profile_List.png?raw=true" alt="Admin Profile List Page" width="200"/> | - US 03.02.01 As an administrator, I want to be able to remove profiles.<br> |
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_view_for_facilities.png?raw=true" alt="Admin Facilities View Page" width="200"/> | - US 03.07.01 As an administrator, I want to remove facilities that violate app policy.<br> |
