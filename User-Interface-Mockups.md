@@ -28,7 +28,7 @@
 
 | **Login features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/SignIn.png?raw=true" alt="Entrants List" width="200"/> | - US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/SignIn_Page.png?raw=true" alt="Entrants List" width="200"/> | - US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password|
 
 ## Entrants list
 
