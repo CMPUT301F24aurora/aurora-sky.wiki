@@ -30,11 +30,7 @@
 |----------------------------|------------------|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Entrants_List.png?raw=true" alt="Entrants List" width="200"/> | - US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event<br> - US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list<br> - US 02.07.02 As an organizer I want to send notifications to all selected entrants<br> - US 02.07.03 As an organizer I want to send a notification to all cancelled entrants<br> - US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list |
 
-## Organizers main page
-
-| **Organizers main page features** | **User Stories** |
-|----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Main_page.png?raw=true" alt="Main Page" width="200"/> | - US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app<br> - US 02.01.02 As an organizer I want to store hash data of the generated QR code in my database<br> |
+## Organizers 
 
 | **Organizers Edit Page features** | **User Stories** |
 |----------------------------|------------------|
