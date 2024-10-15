@@ -4,13 +4,13 @@
 
 | **Registration Features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Swimming_Event_SignUp.png?raw=true" alt="Event Sign Up" width="200"/> | - US 01.01.01 As an entrant, I want to join the waiting list for a specific event<br> |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Swimming_Event_SignUp.png?raw=true" alt="Event Sign Up" width="200"/> <br> Features:<br> - event description<br> - registration button for the event | - US 01.01.01 As an entrant, I want to join the waiting list for a specific event<br> |
 
 ## Leave the waitlist for an event
 
 | **Leaving the waitlist features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_List.png?raw=true" alt="Leave Waitlist" width="200"/> | - US 01.01.02 As an entrant, I want to leave the waiting list for a specific event<br> US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_List.png?raw=true" alt="Leave Waitlist" width="200"/> <br> Features:<br> - leave waitinglist<br> - refresh page and join waitlist again| - US 01.01.02 As an entrant, I want to leave the waiting list for a specific event<br> US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up |
 
 ## Providing personal information
 
@@ -22,7 +22,7 @@
 
 | **Notification features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_Results.png?raw=true" alt="Notification" width="200"/> | - US 01.04.01 As an entrant I want to receive a notification when chosen from the waiting list (when I "win" the lottery)<br> - US 01.04.02 As an entrant I want to receive notification if not chosen on the app (when I "lose" the lottery)<br> US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event <br> US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_Results.png?raw=true" alt="Notification" width="200"/><br> Features: <br>- notification when chosen or not <br> - option to accept or decline the invitation | - US 01.04.01 As an entrant I want to receive a notification when chosen from the waiting list (when I "win" the lottery)<br> - US 01.04.02 As an entrant I want to receive notification if not chosen on the app (when I "lose" the lottery)<br> US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event <br> US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event|
 
 ## Login/ Register
 
@@ -42,7 +42,7 @@
 
 | **Entrants list features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Entrants_List_2.png?raw=true" alt="Entrants List" width="200"/> | - US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event<br> US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply<br>- US 02.06.02 As an organizer I want to see a list of all the cancelled entrants<br>- US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list<br> - US 02.07.02 As an organizer I want to send notifications to all selected entrants<br> - US 02.07.03 As an organizer I want to send a notification to all canceled entrants<br> - US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list <br>- US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Entrants_List_2.png?raw=true" alt="Entrants List" width="200"/> <br> Features: <br> -list of accepted entrants<br> - list of cancelled entrants<br> option to send notification to all entrants| - US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event<br> US 02.06.01 As an organizer I want to view a list of all chosen entrants who are invited to apply<br>- US 02.06.02 As an organizer I want to see a list of all the cancelled entrants<br>- US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list<br> - US 02.07.02 As an organizer I want to send notifications to all selected entrants<br> - US 02.07.03 As an organizer I want to send a notification to all canceled entrants<br> - US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list <br>- US 02.06.04 As an organizer I want to cancel entrants that did not sign up for the event|
 
 
 
