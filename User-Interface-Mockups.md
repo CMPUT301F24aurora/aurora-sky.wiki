@@ -36,7 +36,7 @@
 
 | **QR CODE** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Swimming_Event_SignUp_geo.png?raw=true" alt="Entrants List" width="200"/> | -US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code <br> US 01.06.02 As an entrant I want to be able to be sign up for an event by scanning the QR code <br> |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/QR-code.png?raw=true" alt="Entrants List" width="200"/> | -US 01.06.01 As an entrant I want to view event details within the app by scanning the promotional QR code <br> US 01.06.02 As an entrant I want to be able to be sign up for an event by scanning the QR code <br> |
 
 ## Entrants list
 
