@@ -55,14 +55,14 @@
 |----------------------------|------------------|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_View.png?raw=true" alt="Main Page" width="200"/> | - US 03.04.01 As an administrator, I want to be able to browse events.<br> - US 03.05.01 As an administrator, I want to be able to browse profiles.|
 
-| **Admin View/Edit Event List features** | **User Stories** |
+| **Admin Edit Event List features** | **User Stories** |
 |----------------------------|------------------|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_view_for_events.png?raw=true" alt="Main Page" width="200"/> | - US 03.01.01 As an administrator, I want to be able to remove events.|
 
-| **Admin View/Edit Profile List features** | **User Stories** |
+| **Admin Edit Profile List features** | **User Stories** |
 |----------------------------|------------------|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_Profile_List.png?raw=true" alt="Main Page" width="200"/> | - US 03.02.01 As an administrator, I want to be able to remove profiles.|
 
-| **Admin View/Edit Facilites List features** | **User Stories** |
+| **Admin Edit Facilites List features** | **User Stories** |
 |----------------------------|------------------|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_view_for_facilities.png?raw=true" alt="Main Page" width="200"/> | - US 03.07.01 As an administrator I want to remove facilities that violate app policy.|
