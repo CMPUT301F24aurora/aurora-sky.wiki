@@ -55,7 +55,7 @@
 
 | **Organizer Edit Page** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organiers_Event_Edit.png?raw=true" alt="Entrants List" width="200"/> |- US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants <br>|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Event_Edit.png?raw=true" alt="Entrants List" width="200"/> |- US 02.04.02 As an organizer I want to update an event poster to provide visual information to entrants <br>|
 
 
 ## Admin
