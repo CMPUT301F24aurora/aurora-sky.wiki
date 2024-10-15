@@ -22,7 +22,7 @@
 
 | **Notification features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_List.png?raw=true" alt="Notification" width="200"/> | - US 01.04.01 As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)<br> - US 01.04.02 As an entrant I want to receive notification if not chosen on the app (when I "lose" the lottery)<br> |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_Results.png?raw=true" alt="Notification" width="200"/> | - US 01.04.01 As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)<br> - US 01.04.02 As an entrant I want to receive notification if not chosen on the app (when I "lose" the lottery)<br> |
 
 ## Entrants list
 
