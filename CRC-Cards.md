@@ -116,4 +116,4 @@
 
 ### Collaborators
 - Entrant
-- Organizerv
+- Organizer
