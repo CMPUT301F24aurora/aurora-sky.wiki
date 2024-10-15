@@ -24,11 +24,19 @@
 |----------------------------|------------------|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_Results.png?raw=true" alt="Notification" width="200"/> | - US 01.04.01 As an entrant I want to receive notification when chosen from the waiting list (when I "win" the lottery)<br> - US 01.04.02 As an entrant I want to receive notification if not chosen on the app (when I "lose" the lottery)<br> US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event <br> US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event|
 
+## Login
+
+| **Login features** | **User Stories** |
+|----------------------------|------------------|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Entrants_List.png?raw=true" alt="Entrants List" width="200"/> | - As an entrant, I want to be identified by my device, so that I don't have to use a username and password|
+
 ## Entrants list
 
 | **Entrants list features** | **User Stories** |
 |----------------------------|------------------|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Organizers_Entrants_List.png?raw=true" alt="Entrants List" width="200"/> | - US 02.06.03 As an organizer I want to see a final list of entrants who enrolled for the event<br> - US 02.07.01 As an organizer I want to send notifications to all entrants on the waiting list<br> - US 02.07.02 As an organizer I want to send notifications to all selected entrants<br> - US 02.07.03 As an organizer I want to send a notification to all cancelled entrants<br> - US 02.02.01 As an organizer I want to view the list of entrants who joined my event waiting list |
+
+
 
 ## Organizers 
 
