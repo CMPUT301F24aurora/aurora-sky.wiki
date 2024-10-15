@@ -32,7 +32,7 @@
 
 | **Geolocation features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Swimming_Event_SignUp.png?raw=true" alt="Entrants List" width="200"/> | - US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation. <br> |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Swimming_Event_SignUp_geo.png?raw=true" alt="Entrants List" width="200"/> | - US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation. <br> |
 
 ## Entrants list
 
