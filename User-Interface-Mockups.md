@@ -10,7 +10,7 @@
 
 | **Leaving the waitlist features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_List.png?raw=true" alt="Leave Waitlist" width="200"/> | - US 01.01.02 As an entrant, I want to leave the waiting list for a specific event<br> |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_List.png?raw=true" alt="Leave Waitlist" width="200"/> | - US 01.01.02 As an entrant, I want to leave the waiting list for a specific event<br> https://github.com/CMPUT301F24aurora/aurora-sky/wiki/User-Interface-Mockups/_edit |
 
 ## Providing personal information
 
