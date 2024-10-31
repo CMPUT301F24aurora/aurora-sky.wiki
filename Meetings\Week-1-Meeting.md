@@ -1,0 +1,13 @@
+# Attendance
+* Soham
+* Siddharth
+* Dhenamuthan 
+* Bella
+* Donna 
+
+# Tasks
+* Set up individual branches and cloned the project repository.
+* Reviewed and discussed essential user stories to cover for project part 3
+* Added all team members to the database
+* Assigned team members to either UI or backend tasks
+* Create classes according to the CRC cards
