@@ -10,7 +10,7 @@ This is the wiki of Aurora-sky
 
 # Meetings
 ## Sprint 1 (Oct 21 - Oct 27)
-### [Planning]
+### [Planning](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/Meetings%5CWeek-1-Meeting)
 ### [Standup]
 
 ## Sprint 2 (Oct 28 - Nov 4)
