@@ -12,9 +12,7 @@ This is the wiki of Aurora-sky
 ## Sprint 1 (Oct 21 - Oct 27)
 ### [Planning]
 ### [Standup]
-### [Retrospective]
 
 ## Sprint 2 (Oct 28 - Nov 4)
 ### [Planning]
 ### [Standup]
-### [Retrospective]
