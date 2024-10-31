@@ -1,11 +1,11 @@
-# Attendance:
+# Attendance
 * Soham
 * Siddharth
 * Dhenamuthan 
 * Bella
 * Donna 
 
-# Tasks:
+# Tasks
 * Set up individual branches and cloned the project repository.
 * Reviewed and discussed essential user stories to cover for project part 3
 * Added all team members to the database
