@@ -4,6 +4,7 @@
 * Dhenamuthan 
 * Bella
 * Donna 
+* Anshul
 
 # Tasks
 * Set up individual branches and cloned the project repository.
@@ -11,3 +12,11 @@
 * Added all team members to the database
 * Assigned team members to either UI or backend tasks
 * Create classes according to the CRC cards
+
+# Tasks Completed
+* Soham - 
+* Siddharth - 
+* Dhenamuthan -
+* Bella -
+* Donna - Created Organizer class, allow organizers to create events, working on geolocation
+* Anshul -
