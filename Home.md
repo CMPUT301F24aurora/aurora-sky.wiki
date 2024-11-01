@@ -9,10 +9,10 @@ This is the wiki of Aurora-sky
 ### [User Interface Mockups](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/User-Interface-Mockups)
 
 # Meetings
-## Sprint 1 (Oct 21 - Oct 27)
+## Sprint 1 (Oct 24 - Oct 31)
 ### [Planning](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/Meetings%5CWeek-1-Meeting)
 ### [Standup](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/Meetings--Oct-31-Meeting)
 
-## Sprint 2 (Oct 28 - Nov 4)
+## Sprint 2 (Nov 1 - Nov 7)
 ### [Planning]
 ### [Standup]
