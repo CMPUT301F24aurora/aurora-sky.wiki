@@ -14,7 +14,7 @@
 * Create classes according to the CRC cards
 
 # Tasks Completed
-* Soham - 
+* Soham - Worked on XML files. Created entrant_profile, entrant_details, organizer_create_event, organizer_edit_event
 * Siddharth - 
 * Dhenamuthan -
 * Bella -
