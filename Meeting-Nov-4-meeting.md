@@ -10,7 +10,7 @@
 * Code represents half of the project user stories
 
 # Tasks Completed
-* Soham - 
+* Soham - XML files, worked on better UI, organizer edit events, organizer event details
 * Siddharth - 
 * Dhenamuthan -
 * Bella -
