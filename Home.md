@@ -17,4 +17,4 @@ This is the wiki of Aurora-sky
 
 ## Sprint 3 (Nov 1 - Nov 8)
 ### [Meeting Nov 4](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/Meeting-Nov-4-meeting)
-### [Meeting Nov 8](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/Meeting-Nov-8-meeting)
+### [Meeting Nov 7](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/Meeting-Nov-7)
