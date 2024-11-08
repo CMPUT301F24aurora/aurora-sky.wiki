@@ -11,8 +11,8 @@
 
 # Tasks Completed
 * Soham - XML files, worked on better UI, organizer edit events, organizer event details
-* Siddharth - 
-* Dhenamuthan -
-* Bella -
-* Donna - Geolocation, connecting entrant and organizer database
-* Anshul -
+* Siddharth - waitlists, event creation, linking them both, test case
+* Dhenamuthan - UI figma, facility edit, admin, facility profile 
+* Bella - created facilities and worked on admin 
+* Donna - Geolocation, connecting entrant and organizer database, profile picture
+* Anshul - Worked on admin user stories and QR code
