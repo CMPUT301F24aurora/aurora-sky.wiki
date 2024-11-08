@@ -15,8 +15,8 @@
 
 # Tasks Completed
 * Soham - Worked on XML files. Created entrant_profile, entrant_details, organizer_create_event, organizer_edit_event
-* Siddharth - 
-* Dhenamuthan -
-* Bella -
+* Siddharth - Created most of the CRC class and the starter code, started working on notifications
+* Dhenamuthan - UI, Figma, XML files, Event class
+* Bella - created facility class , UI 
 * Donna - Created Organizer class, allow organizers to create events, working on geolocation
-* Anshul -
+* Anshul - Organizer page and QR code 
