@@ -32,7 +32,7 @@
 
 | **Geolocation features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Swimming_Event_SignUp_geo.png?raw=true" alt="Entrants List" width="200"/> <br> The user is prompted to share their location before joining the waiting list.| - US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation. <br> |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Swimming_Event_SignUp_geo.png?raw=true" alt="Entrants List" width="200"/> <img src ="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/organizer_map_location_share_.png" alt="Entrants List" width="200"/><br> The user is prompted to share their location before joining the waiting list.| - US 01.08.01 As an entrant, I want to be warned before joining a waiting list that requires geolocation. <br> - US 02.02.02 As an organizer I want to see on a map where entrants joined my event waiting list from.|
 
 | **QR CODE** | **User Stories** |
 |----------------------------|------------------|
@@ -67,3 +67,9 @@
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_view_for_event_detail.png?raw=true" alt="Admin Profile List Page" width="200"/> |- US 03.03.02 As an administrator, I want to be able to remove hashed QR code data.<br>|
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_Profile_List.png?raw=true" alt="Admin Profile List Page" width="200"/> | - US 03.02.01 As an administrator, I want to be able to remove profiles.<br> |
 | <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_view_for_facilities.png?raw=true" alt="Admin Facilities View Page" width="200"/> | - US 03.07.01 As an administrator, I want to remove facilities that violate app policy.<br> |
+
+## Admin
+
+| **Admin View and Edit Page features** | **User Stories** |
+|----------------------------|------------------|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Admin_View.png?raw=true" alt="Admin View Page" width="200"/><br> Administrators can browse events and profiles | - US 03.04.01 As an administrator, I want to be able to browse events.<br> - US 03.05.01 As an administrator, I want to be able to browse profiles.<br> |
