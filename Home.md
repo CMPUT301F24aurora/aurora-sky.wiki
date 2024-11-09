@@ -4,7 +4,7 @@ This is the wiki of Aurora-sky
 # Object-Oriented Analysis and Design
 ### [CRC Cards](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/CRC-Cards) 
 
-#UML
+# UML
 ### [UML](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/UML)
 
 # User Interface Mockups and Storyboard Sequences
