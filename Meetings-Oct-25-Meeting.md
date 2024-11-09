@@ -19,4 +19,4 @@
 * Dhenamuthan - UI, Figma, XML files, Event class
 * Bella - created facility class , UI 
 * Donna - Created Organizer class, allow organizers to create events, working on geolocation
-* Anshul - Organizer page and QR code 
+* Anshul - Organizer page and QR code generation and hashing
