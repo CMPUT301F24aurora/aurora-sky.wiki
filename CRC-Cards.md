@@ -117,3 +117,46 @@
 ### Collaborators
 - Entrant
 - Organizer
+
+---
+
+# QR Code
+
+### Responsibilities
+- Generate unique QR codes for events. 
+- Validate scanned QR codes and extract event details.
+- Store hashed data of QR codes for future verification.
+
+### Collaborators
+- Event
+- Organizer
+- Entrant
+
+---
+
+# Users
+
+### Responsibilities
+- Store and manage basic information such as name, email, and profile picture.
+- Provide unique identification (e.g., device-based or through a user ID).
+- Allow setting and updating notification preferences.
+
+### Collaborators
+- Entrant
+- Organizer
+- Admin
+---
+
+# Images
+
+### Responsibilities
+- Handle uploading, displaying, and removing images.
+- Interface with Firebase or other storage to manage image data.
+- Generate default profile images for entrants without uploaded images.
+- Poster for events
+
+### Collaborators
+- Event
+- Admin
+- Entrant
+---
