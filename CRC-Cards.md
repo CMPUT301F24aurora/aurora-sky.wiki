@@ -160,3 +160,12 @@
 - Admin
 - Entrant
 ---
+# Sampling
+
+### Responsibilities
+- Only samples if the waitinglist size is greater than event capacity
+- Takes the entrants in the waitinglist and randomly chooses entrants 
+### Collaborators
+- Event
+- Entrant
+---
