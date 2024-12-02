@@ -17,10 +17,11 @@
   * Set up the lottery sampling feature and worked on the related user stories
 
 * Bella 
-  * Focused on unit testing to ensure functionality
+  * Focused on the entire unit testing to ensure functionality
 
 * Siddharth
   * Implemented image upload functionality for both posters and profile pictures.
+  * Geolocation, enable/disable notifications, waitlist cap - related user stories
 
 * Anshul
   * Displayed all information for profiles, events, and facilities in the Admin View
