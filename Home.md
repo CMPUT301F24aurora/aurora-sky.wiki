@@ -5,7 +5,7 @@ This is the wiki of Aurora-sky
 ### [CRC Cards](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/CRC-Cards) 
 
 # UML
-### [UML](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/UML)
+### [UML](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/Updated-UML)
 
 # User Interface Mockups and Storyboard Sequences
 ### [Storyboard](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/StoryBoard-updated)
