@@ -22,7 +22,7 @@
 
 | **Notification features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_Results.png?raw=true" alt="Notification" width="200"/><be> Entrants are infomed about winning or losing and have the option to accept or decline invitations to participate in events. | - US 01.04.01 As an entrant I want to receive a notification when chosen from the waiting list (when I "win" the lottery)<br> - US 01.04.02 As an entrant I want to receive notification if not chosen on the app (when I "lose" the lottery)<br> US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event <br> US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event|
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/donna-copy/updated_images/Group%201.png" alt="Notification" width="200"/><be> Entrants are infomed about winning or losing and have the option to accept or decline invitations to participate in events. | - US 01.04.01 As an entrant I want to receive a notification when chosen from the waiting list (when I "win" the lottery)<br> - US 01.04.02 As an entrant I want to receive notification if not chosen on the app (when I "lose" the lottery)<br> US 01.05.02 As an entrant I want to be able to accept the invitation to register/sign up when chosen to participate in an event <br> US 01.05.03 As an entrant I want to be able to decline an invitation when chosen to participate in an event|
 
 ## Login/ Register
 
