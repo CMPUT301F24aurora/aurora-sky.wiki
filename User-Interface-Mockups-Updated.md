@@ -1,5 +1,3 @@
-# User Interface Mockups
-
 ## Register for an event
 
 | **Registration Features** | **User Stories** |
