@@ -7,6 +7,10 @@ This is the wiki of Aurora-sky
 # UML
 ### [UML](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/UML)
 
+# Final User Interface Mockups and Storyboard Sequences
+### [Storyboard]
+### [User Interface Mockups](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/User-Interface-Mockups-Updated)
+
 # User Interface Mockups and Storyboard Sequences
 ### [Storyboard](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/Storyboard)
 ### [User Interface Mockups](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/User-Interface-Mockups)
