@@ -8,7 +8,7 @@ This is the wiki of Aurora-sky
 ### [UML](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/UML)
 
 # User Interface Mockups and Storyboard Sequences
-### [Storyboard]
+### [Storyboard](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/StoryBoard-updated)
 ### [User Interface Mockups](https://github.com/CMPUT301F24aurora/aurora-sky/wiki/User-Interface-Mockups-Updated)
 
 # Meetings
