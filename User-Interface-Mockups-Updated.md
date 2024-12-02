@@ -4,19 +4,19 @@
 
 | **Registration Features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Swimming_Event_SignUp.png?raw=true" alt="Event Sign Up" width="200"/> <br> Features:<br> - event description<br> - registration button for the event | - US 01.01.01 As an entrant, I want to join the waiting list for a specific event<br> |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/donna-copy/updated_images/Swimming_Event_SignUp%20(1).png" alt="Event Sign Up" width="200"/> <br> Features:<br> - event description<br> - registration button for the event | - US 01.01.01 As an entrant, I want to join the waiting list for a specific event<br> |
 
 ## Leave the waitlist for an event
 
 | **Leaving the waitlist features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Entrants_Waiting_List.png?raw=true" alt="Leave Waitlist" width="200"/> <br> Features:<br> - leave waitinglist<br> - refresh page and join waitlist again| - US 01.01.02 As an entrant, I want to leave the waiting list for a specific event<br> US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up |
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/donna-copy/updated_images/Entrants_Waiting_List%20(1).png" alt="Leave Waitlist" width="200"/> <br> Features:<br> - leave waitinglist<br> - refresh page and join waitlist again| - US 01.01.02 As an entrant, I want to leave the waiting list for a specific event<br> US 01.05.01 As an entrant I want another chance to be chosen from the waiting list if a selected user declines an invitation to sign up |
 
 ## Providing personal information
 
 | **Personal information features** | **User Stories** |
 |----------------------------|------------------|
-| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Edit_Profile.png?raw=true" alt="Edit Profile" width="200"/> <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/images/Profile%20Page.png?raw=true" alt="Profile Page" width="200"/> <br>Entrants can manage their personal information, profile picture, and notification preferences and opt out of notifications from organizers and admins.| - US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app<br> - US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile<br> - US 01.03.01 As an entrant I want to upload a profile picture for a more personalized experience <br> - US 01.03.02 As an entrant I want to remove profile picture if need be <br> - US 01.03.03 As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.<br> <br> - US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admin <br>
+| <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/donna-copy/updated_images/Profile%20Page%20(1).png" alt="Edit Profile" width="200"/> <img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/donna-copy/updated_images/Edit_Profile%20(1).png" alt="Profile Page" width="200"/> <br>Entrants can manage their personal information, profile picture, and notification preferences and opt out of notifications from organizers and admins.| - US 01.02.01 As an entrant, I want to provide my personal information such as name, email and optional phone number in the app<br> - US 01.02.02 As an entrant I want to update information such as name, email and contact information on my profile<br> - US 01.03.01 As an entrant I want to upload a profile picture for a more personalized experience <br> - US 01.03.02 As an entrant I want to remove profile picture if need be <br> - US 01.03.03 As an entrant I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.<br> <br> - US 01.04.03 As an entrant I want to opt out of receiving notifications from organizers and admin <br>
 
 ## Notification
 
