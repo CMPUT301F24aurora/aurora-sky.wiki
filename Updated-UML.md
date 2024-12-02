@@ -1,0 +1,1 @@
+<img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/updated_images/aurora.drawio.png">
