@@ -1,1 +1,1 @@
-<img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/updated_images/CMPUT_301_UIMockUPs%20(1).png">
+<img src="https://github.com/CMPUT301F24aurora/aurora-sky/blob/main/updated_images/CMPUT_301_UIMockUPs%20(2).png">
